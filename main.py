@@ -8,6 +8,9 @@ import os
 
 WORD = "Mondaze"
 
+# The gate wants one word, 1 to 20 characters; refuse a bad entry outright.
+assert WORD.isalpha() and 1 <= len(WORD) <= 20
+
 
 def write_entry() -> str:
     os.makedirs("/output", exist_ok=True)
